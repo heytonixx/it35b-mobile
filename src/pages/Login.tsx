@@ -8,6 +8,8 @@ const Login:React.FC = () => {
 
     const doLogin = () => {
         navigation.push('/app', 'forward', 'replace');
+        const signInwithGoogle = aync () => {
+            await SupabaseClient.auth.signInwith
     }
     return(
         <IonPage>
@@ -21,7 +23,7 @@ const Login:React.FC = () => {
             </IonHeader>
 
             <IonContent fullscreen>
-                <IonButton expand="full" onClick={() => doLogin()}>
+                <IonButton expand="full" onClick=(signInWithGoogle) fill="outline">
                     Login
                 </IonButton>
             </IonContent>
